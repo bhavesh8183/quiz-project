@@ -108,7 +108,8 @@
 </div>
 <div class="center-page" id="resultPage" style="display:none;">
     <div class="box">
-        <h1>🎉 Quiz Completed 🎉</h1>
+        <h1>Quiz Completed </h1>
+        <h2>thanku for Attempting</h2>
         <p class="score" id="score"></p>
 
         <div style="text-align:center;">
